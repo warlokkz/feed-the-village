@@ -1,0 +1,53 @@
+{
+  "live": "791dcdcaa",
+  "list": [
+    {
+      "id": "791dcdcaa",
+      "n": 34,
+      "at": "2026-12-26T18:24:50Z",
+      "title": "Choose your cuts, see six flavors and watch guests cheer.",
+      "tag": "web-v0.6.0",
+      "keep": false,
+      "semver": "0.6.0"
+    },
+    {
+      "id": "8a8e2095a",
+      "n": 33,
+      "at": "2026-12-26T10:06:31Z",
+      "title": "Father teaches you. Open Bite of Legend. Find three new vegetables.",
+      "tag": "web-v0.5.0",
+      "keep": false,
+      "semver": "0.5.0"
+    },
+    {
+      "id": "65e34b822",
+      "n": 32,
+      "at": "2026-12-26T07:45:21Z",
+      "title": "Choose what goes in last. Freeze broth, melt jelly or lift the foam.",
+      "tag": "web-v0.4.0",
+      "keep": false,
+      "semver": "0.4.0"
+    },
+    {
+      "id": "25acf22d6",
+      "n": 31,
+      "at": "2026-12-26T06:28:53Z",
+      "title": "Choose what to serve, carve by touch and stir the pot.",
+      "tag": "web-v0.3.0",
+      "keep": false,
+      "semver": "0.3.0"
+    },
+    {
+      "id": "afe19481a",
+      "n": 30,
+      "at": "2026-12-26T05:41:04Z",
+      "title": "Fewer passers-by and lighter village scenery on phones.",
+      "tag": "web-v0.2.3",
+      "keep": false,
+      "semver": "0.2.3"
+    }
+  ],
+  "highN": 34,
+  "highSemver": "0.6.0",
+  "highId": "791dcdcaa"
+}
