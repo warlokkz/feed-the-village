@@ -1,0 +1,53 @@
+{
+  "live": "b1027f2cf",
+  "list": [
+    {
+      "id": "b1027f2cf",
+      "n": 39,
+      "at": "2026-12-26T23:10:52Z",
+      "title": "Ask the guide, carve with clearer cues and keep the kitchen clear.",
+      "tag": "web-v0.7.1",
+      "keep": false,
+      "semver": "0.7.1"
+    },
+    {
+      "id": "0f5aedc8b",
+      "n": 38,
+      "at": "2026-12-26T20:55:14Z",
+      "title": "A clue deep underground ties the family’s story to the final feast.",
+      "tag": "web-v0.7.0",
+      "keep": false,
+      "semver": "0.7.0"
+    },
+    {
+      "id": "4c2caa7ac",
+      "n": 37,
+      "at": "2026-12-26T20:25:51Z",
+      "title": "Steadier iPhone graphics and better reports after interruptions.",
+      "tag": "web-v0.6.3",
+      "keep": false,
+      "semver": "0.6.3"
+    },
+    {
+      "id": "4fb223a54",
+      "n": 36,
+      "at": "2026-12-26T19:53:34Z",
+      "title": "See the forest and the cooking fire in Father’s story.",
+      "tag": "web-v0.6.2",
+      "keep": false,
+      "semver": "0.6.2"
+    },
+    {
+      "id": "7f99824be",
+      "n": 35,
+      "at": "2026-12-26T19:28:20Z",
+      "title": "Meet Father in the kitchen. Your phone can recover from a graphics interruption with fewer restarts.",
+      "tag": "web-v0.6.1",
+      "keep": false,
+      "semver": "0.6.1"
+    }
+  ],
+  "highN": 39,
+  "highSemver": "0.7.1",
+  "highId": "b1027f2cf"
+}
